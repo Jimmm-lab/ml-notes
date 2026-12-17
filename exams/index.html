@@ -395,7 +395,7 @@ table.mt.gb-t td,table.mt.gb-t th{text-align:center}
 .map li{grid-template-columns:minmax(9em,1fr) auto}
 /* on a phone, a row with three or more chips puts them under the label instead of squeezing it */
 @media (max-width:520px){.map li:has(.qs a:nth-child(3)){grid-template-columns:minmax(0,1fr)}.map li:has(.qs a:nth-child(3)) .qs{justify-content:flex-start}}
-.qlist .rep{font-style:normal;font-size:11.5px;margin-left:8px;padding:1px 7px;border-radius:999px;background:var(--sun-soft);color:var(--ink);vertical-align:1px}
+.qlist .rep{font-style:normal;font-size:11.5px;margin-left:8px;padding:1px 7px;border-radius:999px;background:var(--sun-soft);color:var(--ink);vertical-align:1px;display:inline-block;white-space:nowrap}
 </style>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="canonical" href="https://jimmm-lab.github.io/ml-notes/exams/index.html">
@@ -421,6 +421,16 @@ table.mt.gb-t td,table.mt.gb-t th{text-align:center}
     <span class="meta"><span>學長姊手寫答案 + 批改註記</span><span>Claude 詳解</span><span>4 個互動實驗</span></span>
   </span>
   <span class="go"><span class="bar"><i id="p-2024-mid"></i></span><small id="t-2024-mid">已掌握 0／8 題</small><span class="btn">開始作答<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+</a>
+
+<a class="exam-card" href="2025-final.html">
+  <span class="cal" aria-hidden="true"><b>2025</b><span>12/23</span><small>期末考</small></span>
+  <span>
+    <h2>2025 期末考</h2>
+    <p>114 學年的期末考。9 大題全都是前兩年考過的題目：SVM 的 C、決策樹、OOB、Gradient Boosting、PCA、K-means、輪廓係數與 GMM，涵蓋第 5–9 章。</p>
+    <span class="meta"><span>只有題目，無參考答案</span><span>Claude 詳解</span><span>8 個互動實驗</span></span>
+  </span>
+  <span class="go"><span class="bar"><i id="p-2025-final"></i></span><small id="t-2025-final">已掌握 0／9 題</small><span class="btn">開始作答<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
 </a>
 
 <a class="exam-card" href="2024-final.html">
@@ -459,42 +469,59 @@ table.mt.gb-t td,table.mt.gb-t th{text-align:center}
   <li><a href="2024-midterm.html#q8" data-q="q8"><span class="n">8</span><span>Softmax 迴歸</span><small>15%</small></a></li>
 </ol>
 
+<h2>2025 期末考考了什麼</h2>
+<p class="sub">第 2 題 20%，其餘各 10%。「三年都考」「考過兩年」是這一題在 2023–2025 三份期末考裡出現的年數。</p>
+<div class="weights">
+  <div class="wbar" role="img" aria-label="第 5 章 10%，第 6 章 20%，第 7 章 20%，第 8 章 10%，第 9 章 40%"><span style="flex:10;background:var(--sea-soft)">第 5 章</span><span style="flex:20;background:var(--sun-soft)">第 6 章 20%</span><span style="flex:20;background:var(--panel)">第 7 章 20%</span><span style="flex:10;background:var(--sea-soft)">第 8 章</span><span style="flex:40;background:var(--sun-soft)">第 9 章 40%</span></div>
+</div>
+<ol class="qlist" data-exam="2025-final">
+  <li><a href="2025-final.html#q1" data-q="q1"><span class="n">1</span><span>線性 SVM 的超參數 C<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2025-final.html#q2" data-q="q2"><span class="n">2</span><span>決策樹：Gini、複雜度與縮放<em class="rep">三年都考</em></span><small>20%</small></a></li>
+  <li><a href="2025-final.html#q3" data-q="q3"><span class="n">3</span><span>隨機森林的 OOB 誤差<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2025-final.html#q4" data-q="q4"><span class="n">4</span><span>Gradient Boosting<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2025-final.html#q5" data-q="q5"><span class="n">5</span><span>降維與 PCA<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2025-final.html#q6" data-q="q6"><span class="n">6</span><span>K-means 演算法<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2025-final.html#q7" data-q="q7"><span class="n">7</span><span>輪廓係數<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2025-final.html#q8" data-q="q8"><span class="n">8</span><span>GMM 的參數<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2025-final.html#q9" data-q="q9"><span class="n">9</span><span>GMM 的異常偵測與分群邊界<em class="rep">三年都考</em></span><small>10%</small></a></li>
+</ol>
+
 <h2>2024 期末考考了什麼</h2>
 <p class="sub">每大題 10%，依章節分配如下。</p>
 <div class="weights">
   <div class="wbar" role="img" aria-label="第 5 章 20%，第 6 章 20%，第 7 章 20%，第 8 章 10%，第 9 章 30%"><span style="flex:20;background:var(--sea-soft)">第 5 章 20%</span><span style="flex:20;background:var(--sun-soft)">第 6 章 20%</span><span style="flex:20;background:var(--panel)">第 7 章 20%</span><span style="flex:10;background:var(--sea-soft)">第 8 章</span><span style="flex:30;background:var(--sun-soft)">第 9 章 30%</span></div>
 </div>
 <ol class="qlist" data-exam="2024-final">
-  <li><a href="2024-final.html#q1" data-q="q1"><span class="n">1</span><span>線性 SVM 的超參數 C</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q2" data-q="q2"><span class="n">2</span><span>RBF 相似度特徵</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q3" data-q="q3"><span class="n">3</span><span>決策樹的 Gini 不純度</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q4" data-q="q4"><span class="n">4</span><span>決策樹的計算複雜度</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q5" data-q="q5"><span class="n">5</span><span>隨機森林的 OOB 誤差</span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q1" data-q="q1"><span class="n">1</span><span>線性 SVM 的超參數 C<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q2" data-q="q2"><span class="n">2</span><span>RBF 相似度特徵<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q3" data-q="q3"><span class="n">3</span><span>決策樹的 Gini 不純度<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q4" data-q="q4"><span class="n">4</span><span>決策樹的計算複雜度<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q5" data-q="q5"><span class="n">5</span><span>隨機森林的 OOB 誤差<em class="rep">三年都考</em></span><small>10%</small></a></li>
   <li><a href="2024-final.html#q6" data-q="q6"><span class="n">6</span><span>集成學習</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q7" data-q="q7"><span class="n">7</span><span>降維與 PCA</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q8" data-q="q8"><span class="n">8</span><span>輪廓係數</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q9" data-q="q9"><span class="n">9</span><span>GMM 的參數</span><small>10%</small></a></li>
-  <li><a href="2024-final.html#q10" data-q="q10"><span class="n">10</span><span>GMM 的異常偵測與分群邊界</span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q7" data-q="q7"><span class="n">7</span><span>降維與 PCA<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q8" data-q="q8"><span class="n">8</span><span>輪廓係數<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q9" data-q="q9"><span class="n">9</span><span>GMM 的參數<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2024-final.html#q10" data-q="q10"><span class="n">10</span><span>GMM 的異常偵測與分群邊界<em class="rep">三年都考</em></span><small>10%</small></a></li>
 </ol>
 
 <h2>2023 期末考考了什麼</h2>
-<p class="sub">第 3、8 題各 20%，其餘各 10%。標了「重複」的題目在 2024 期末考又考了一次。</p>
+<p class="sub">第 3、8 題各 20%，其餘各 10%。</p>
 <div class="weights">
   <div class="wbar" role="img" aria-label="第 5 章 20%，第 6 章 20%，第 7 章 20%，第 8 章 10%，第 9 章 30%"><span style="flex:20;background:var(--sea-soft)">第 5 章 20%</span><span style="flex:20;background:var(--sun-soft)">第 6 章 20%</span><span style="flex:20;background:var(--panel)">第 7 章 20%</span><span style="flex:10;background:var(--sea-soft)">第 8 章</span><span style="flex:30;background:var(--sun-soft)">第 9 章 30%</span></div>
 </div>
 <ol class="qlist" data-exam="2023-final">
-  <li><a href="2023-final.html#q1" data-q="q1"><span class="n">1</span><span>線性 SVM 的超參數 C<em class="rep">重複</em></span><small>10%</small></a></li>
-  <li><a href="2023-final.html#q2" data-q="q2"><span class="n">2</span><span>RBF 相似度特徵<em class="rep">重複</em></span><small>10%</small></a></li>
-  <li><a href="2023-final.html#q3" data-q="q3"><span class="n">3</span><span>決策樹：縮放、Gini 與複雜度</span><small>20%</small></a></li>
-  <li><a href="2023-final.html#q4" data-q="q4"><span class="n">4</span><span>隨機森林的 OOB 誤差<em class="rep">重複</em></span><small>10%</small></a></li>
-  <li><a href="2023-final.html#q5" data-q="q5"><span class="n">5</span><span>Gradient Boosting</span><small>10%</small></a></li>
-  <li><a href="2023-final.html#q6" data-q="q6"><span class="n">6</span><span>降維與 PCA<em class="rep">重複</em></span><small>10%</small></a></li>
-  <li><a href="2023-final.html#q7" data-q="q7"><span class="n">7</span><span>K-means 演算法</span><small>10%</small></a></li>
-  <li><a href="2023-final.html#q8" data-q="q8"><span class="n">8</span><span>GMM 的異常偵測與分群邊界<em class="rep">重複</em></span><small>20%</small></a></li>
+  <li><a href="2023-final.html#q1" data-q="q1"><span class="n">1</span><span>線性 SVM 的超參數 C<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2023-final.html#q2" data-q="q2"><span class="n">2</span><span>RBF 相似度特徵<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2023-final.html#q3" data-q="q3"><span class="n">3</span><span>決策樹：縮放、Gini 與複雜度<em class="rep">三年都考</em></span><small>20%</small></a></li>
+  <li><a href="2023-final.html#q4" data-q="q4"><span class="n">4</span><span>隨機森林的 OOB 誤差<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2023-final.html#q5" data-q="q5"><span class="n">5</span><span>Gradient Boosting<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2023-final.html#q6" data-q="q6"><span class="n">6</span><span>降維與 PCA<em class="rep">三年都考</em></span><small>10%</small></a></li>
+  <li><a href="2023-final.html#q7" data-q="q7"><span class="n">7</span><span>K-means 演算法<em class="rep">考過兩年</em></span><small>10%</small></a></li>
+  <li><a href="2023-final.html#q8" data-q="q8"><span class="n">8</span><span>GMM 的異常偵測與分群邊界<em class="rep">三年都考</em></span><small>20%</small></a></li>
 </ol>
 
 <h2>依講義找考題</h2>
-<p class="sub">每一篇講義考過哪些題目。灰色的篇章目前的考卷沒有直接出題，但仍是課程範圍；第 6–9 章的講義完成後會改成可以點的連結。</p>
+<p class="sub">每一篇講義考過哪些題目。灰色的篇章目前的考卷沒有直接出題，但仍是課程範圍。</p>
 <div class="map">
   <h3><span class="badge">2</span>第 2 章　完整的機器學習專案</h3>
   <ul>
@@ -527,42 +554,42 @@ table.mt.gb-t td,table.mt.gb-t th{text-align:center}
   <h3><span class="badge">5</span>第 5 章　支援向量機</h3>
   <ul>
     <li class="none"><a class="l" href="../ch5/01-linear-svm.html">線性 SVM 與最寬的街道<small>大間隔分類、支援向量</small></a><span class="qs"><em>未出題</em></span></li>
-    <li><a class="l" href="../ch5/02-soft-margin.html#c">軟間隔與超參數 C<small>C 對街道寬度與間隔違規的影響</small></a><span class="qs"><a href="2024-final.html#q1">24期末 Q1</a><a href="2023-final.html#q1">23期末 Q1</a></span></li>
+    <li><a class="l" href="../ch5/02-soft-margin.html#c">軟間隔與超參數 C<small>C 對街道寬度與間隔違規的影響</small></a><span class="qs"><a href="2025-final.html#q1">25期末 Q1</a><a href="2024-final.html#q1">24期末 Q1</a><a href="2023-final.html#q1">23期末 Q1</a></span></li>
     <li><a class="l" href="../ch5/03-poly-kernel.html#kernel-trick">多項式特徵與多項式核<small>核技巧</small></a><span class="qs"><a href="2024-final.html#q2">24期末 Q2</a><a href="2023-final.html#q2">23期末 Q2</a></span></li>
     <li><a class="l" href="../ch5/04-rbf-kernel.html#similarity">相似度特徵與高斯 RBF 核<small>地標、相似度特徵、γ</small></a><span class="qs"><a href="2024-final.html#q2">24期末 Q2</a><a href="2023-final.html#q2">23期末 Q2</a></span></li>
     <li class="none"><a class="l" href="../ch5/05-svm-regression.html">SVM 迴歸<small>ε 管子</small></a><span class="qs"><em>未出題</em></span></li>
     <li class="none"><a class="l" href="../ch5/06-hard-margin-math.html">背後的數學：硬間隔<small>函數間隔、幾何間隔、二次規劃</small></a><span class="qs"><em>未出題</em></span></li>
-    <li><a class="l" href="../ch5/07-soft-margin-math.html#hinge">背後的數學：軟間隔與 hinge loss<small>hinge loss 與線性 SVM 的成本函數</small></a><span class="qs"><a href="2024-final.html#q1">24期末 Q1</a><a href="2023-final.html#q1">23期末 Q1</a></span></li>
+    <li><a class="l" href="../ch5/07-soft-margin-math.html#hinge">背後的數學：軟間隔與 hinge loss<small>hinge loss 與線性 SVM 的成本函數</small></a><span class="qs"><a href="2025-final.html#q1">25期末 Q1</a><a href="2024-final.html#q1">24期末 Q1</a><a href="2023-final.html#q1">23期末 Q1</a></span></li>
   </ul>
   <h3><span class="badge">6</span>第 6 章　決策樹</h3>
   <ul>
     <li class="none"><a class="l" href="../ch6/01-train-predict.html">決策樹：訓練、視覺化與預測<small>節點、從根走到葉、決策邊界</small></a><span class="qs"><em>未出題</em></span></li>
-    <li><a class="l" href="../ch6/02-gini-entropy.html#gini">Gini 不純度與熵<small>Gini 怎麼算、和熵的比較</small></a><span class="qs"><a href="2024-final.html#q3">24期末 Q3</a><a href="2023-final.html#q3">23期末 Q3</a></span></li>
-    <li><a class="l" href="../ch6/03-cart.html#cost">CART 演算法<small>成本函數 J、怎麼選切法、不需要特徵縮放</small></a><span class="qs"><a href="2024-final.html#q3">24期末 Q3</a><a href="2024-final.html#q4">24期末 Q4</a><a href="2023-final.html#q3">23期末 Q3</a></span></li>
-    <li><a class="l" href="../ch6/04-complexity.html">計算複雜度<small>預測 O(log₂ m)、訓練 O(n·m·log₂ m)</small></a><span class="qs"><a href="2024-final.html#q4">24期末 Q4</a><a href="2023-final.html#q3">23期末 Q3</a></span></li>
+    <li><a class="l" href="../ch6/02-gini-entropy.html#gini">Gini 不純度與熵<small>Gini 怎麼算、和熵的比較</small></a><span class="qs"><a href="2025-final.html#q2">25期末 Q2</a><a href="2024-final.html#q3">24期末 Q3</a><a href="2023-final.html#q3">23期末 Q3</a></span></li>
+    <li><a class="l" href="../ch6/03-cart.html#cost">CART 演算法<small>成本函數 J、怎麼選切法、不需要特徵縮放</small></a><span class="qs"><a href="2025-final.html#q2">25期末 Q2</a><a href="2024-final.html#q3">24期末 Q3</a><a href="2024-final.html#q4">24期末 Q4</a><a href="2023-final.html#q3">23期末 Q3</a></span></li>
+    <li><a class="l" href="../ch6/04-complexity.html">計算複雜度<small>預測 O(log₂ m)、訓練 O(n·m·log₂ m)</small></a><span class="qs"><a href="2025-final.html#q2">25期末 Q2</a><a href="2024-final.html#q4">24期末 Q4</a><a href="2023-final.html#q3">23期末 Q3</a></span></li>
     <li class="none"><a class="l" href="../ch6/05-regularization.html">正則化超參數<small>無參數模型、min_* 與 max_*</small></a><span class="qs"><em>未出題</em></span></li>
-    <li><a class="l" href="../ch6/06-regression.html#cost">迴歸樹<small>葉子預測平均、用 MSE 找切法</small></a><span class="qs"><a href="2023-final.html#q5">23期末 Q5</a></span></li>
+    <li><a class="l" href="../ch6/06-regression.html#cost">迴歸樹<small>葉子預測平均、用 MSE 找切法</small></a><span class="qs"><a href="2025-final.html#q4">25期末 Q4</a><a href="2023-final.html#q5">23期末 Q5</a></span></li>
     <li><a class="l" href="../ch6/07-limitations.html#forest">決策樹的弱點<small>怕旋轉、變異大、很多棵樹投票</small></a><span class="qs"><a href="2024-final.html#q6">24期末 Q6</a></span></li>
   </ul>
   <h3><span class="badge">7</span>第 7 章　集成學習與隨機森林</h3>
   <ul>
     <li><a class="l" href="../ch7/01-ensemble.html#types">集成學習的想法<small>群眾的智慧、獨立的錯誤、四種集成方法</small></a><span class="qs"><a href="2024-final.html#q6">24期末 Q6</a></span></li>
     <li><a class="l" href="../ch7/02-voting.html#soft">投票分類器<small>硬投票與軟投票</small></a><span class="qs"><a href="2024-final.html#q6">24期末 Q6</a></span></li>
-    <li><a class="l" href="../ch7/03-bagging.html#idea">Bagging 與 Pasting<small>取後放回與不放回的抽樣</small></a><span class="qs"><a href="2024-final.html#q5">24期末 Q5</a><a href="2023-final.html#q4">23期末 Q4</a></span></li>
-    <li><a class="l" href="../ch7/04-oob.html#how">Out-of-Bag 評估<small>37% 沒抽到、OOB 誤差怎麼算</small></a><span class="qs"><a href="2024-final.html#q5">24期末 Q5</a><a href="2023-final.html#q4">23期末 Q4</a></span></li>
-    <li><a class="l" href="../ch7/05-random-forest.html#rf">隨機森林與 Extra-Trees<small>每個節點隨機挑特徵、特徵重要性</small></a><span class="qs"><a href="2024-final.html#q5">24期末 Q5</a><a href="2023-final.html#q4">23期末 Q4</a></span></li>
+    <li><a class="l" href="../ch7/03-bagging.html#idea">Bagging 與 Pasting<small>取後放回與不放回的抽樣</small></a><span class="qs"><a href="2025-final.html#q3">25期末 Q3</a><a href="2024-final.html#q5">24期末 Q5</a><a href="2023-final.html#q4">23期末 Q4</a></span></li>
+    <li><a class="l" href="../ch7/04-oob.html#how">Out-of-Bag 評估<small>37% 沒抽到、OOB 誤差怎麼算</small></a><span class="qs"><a href="2025-final.html#q3">25期末 Q3</a><a href="2024-final.html#q5">24期末 Q5</a><a href="2023-final.html#q4">23期末 Q4</a></span></li>
+    <li><a class="l" href="../ch7/05-random-forest.html#rf">隨機森林與 Extra-Trees<small>每個節點隨機挑特徵、特徵重要性</small></a><span class="qs"><a href="2025-final.html#q3">25期末 Q3</a><a href="2024-final.html#q5">24期末 Q5</a><a href="2023-final.html#q4">23期末 Q4</a></span></li>
     <li class="none"><a class="l" href="../ch7/06-adaboost.html">AdaBoost<small>加權錯誤率、模型權重 α、權重更新</small></a><span class="qs"><em>未出題</em></span></li>
-    <li><a class="l" href="../ch7/07-gradient-boosting.html#hand">Gradient Boosting<small>每棵樹學殘差、預測時加起來</small></a><span class="qs"><a href="2023-final.html#q5">23期末 Q5</a></span></li>
+    <li><a class="l" href="../ch7/07-gradient-boosting.html#hand">Gradient Boosting<small>每棵樹學殘差、預測時加起來</small></a><span class="qs"><a href="2025-final.html#q4">25期末 Q4</a><a href="2023-final.html#q5">23期末 Q5</a></span></li>
     <li class="none"><a class="l" href="../ch7/08-gb-tuning.html">學習率與提前停止<small>shrinkage、staged_predict、early stopping</small></a><span class="qs"><em>未出題</em></span></li>
     <li><a class="l" href="../ch7/09-stacking.html#idea">Stacking<small>用 blender 合併預測</small></a><span class="qs"><a href="2024-final.html#q6">24期末 Q6</a></span></li>
   </ul>
   <h3><span class="badge">8</span>第 8 章　降維</h3>
   <ul>
-    <li><a class="l" href="../ch8/01-curse.html#space">維度災難<small>特徵太多的問題、高維空間有多空曠</small></a><span class="qs"><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
-    <li><a class="l" href="../ch8/02-projection-manifold.html#projection">投影與流形學習<small>投影到平面、瑞士捲、流形假設</small></a><span class="qs"><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
-    <li><a class="l" href="../ch8/03-pca.html#variance">PCA 的想法<small>保留最多變異的軸、主成分、SVD</small></a><span class="qs"><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
-    <li><a class="l" href="../ch8/04-explained-variance.html#ratio">投影到 d 維與解釋變異比<small>X·W_d、explained_variance_ratio_</small></a><span class="qs"><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
-    <li><a class="l" href="../ch8/05-choose-d.html#compress">選維度與 PCA 壓縮<small>保留 95% 變異、MNIST 784 → 154、重建誤差</small></a><span class="qs"><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
+    <li><a class="l" href="../ch8/01-curse.html#space">維度災難<small>特徵太多的問題、高維空間有多空曠</small></a><span class="qs"><a href="2025-final.html#q5">25期末 Q5</a><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
+    <li><a class="l" href="../ch8/02-projection-manifold.html#projection">投影與流形學習<small>投影到平面、瑞士捲、流形假設</small></a><span class="qs"><a href="2025-final.html#q5">25期末 Q5</a><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
+    <li><a class="l" href="../ch8/03-pca.html#variance">PCA 的想法<small>保留最多變異的軸、主成分、SVD</small></a><span class="qs"><a href="2025-final.html#q5">25期末 Q5</a><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
+    <li><a class="l" href="../ch8/04-explained-variance.html#ratio">投影到 d 維與解釋變異比<small>X·W_d、explained_variance_ratio_</small></a><span class="qs"><a href="2025-final.html#q5">25期末 Q5</a><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
+    <li><a class="l" href="../ch8/05-choose-d.html#compress">選維度與 PCA 壓縮<small>保留 95% 變異、MNIST 784 → 154、重建誤差</small></a><span class="qs"><a href="2025-final.html#q5">25期末 Q5</a><a href="2024-final.html#q7">24期末 Q7</a><a href="2023-final.html#q6">23期末 Q6</a></span></li>
     <li class="none"><a class="l" href="../ch8/06-big-data.html">隨機 PCA 與增量 PCA<small>svd_solver、IncrementalPCA、隨機投影</small></a><span class="qs"><em>未出題</em></span></li>
     <li class="none"><a class="l" href="../ch8/07-kernel-pca.html">Kernel PCA<small>核技巧、選核與 γ、pre-image</small></a><span class="qs"><em>未出題</em></span></li>
     <li class="none"><a class="l" href="../ch8/08-lle.html">LLE<small>用鄰居重建、攤開瑞士捲</small></a><span class="qs"><em>未出題</em></span></li>
@@ -570,16 +597,16 @@ table.mt.gb-t td,table.mt.gb-t th{text-align:center}
   </ul>
   <h3><span class="badge">9</span>第 9 章　非監督式學習</h3>
   <ul>
-    <li><a class="l" href="../ch9/01-kmeans.html#algorithm">K-Means 分群<small>分類和分群的差別、標記和更新輪流做</small></a><span class="qs"><a href="2023-final.html#q7">23期末 Q7</a></span></li>
-    <li><a class="l" href="../ch9/02-init.html#init">K-Means 的初始化<small>inertia、K-Means++、Mini-batch K-Means</small></a><span class="qs"><a href="2023-final.html#q7">23期末 Q7</a></span></li>
-    <li><a class="l" href="../ch9/03-choose-k.html#silhouette">選群數與輪廓係數<small>手肘法、輪廓係數的 a 和 b、輪廓圖</small></a><span class="qs"><a href="2024-final.html#q8">24期末 Q8</a></span></li>
+    <li><a class="l" href="../ch9/01-kmeans.html#algorithm">K-Means 分群<small>分類和分群的差別、標記和更新輪流做</small></a><span class="qs"><a href="2025-final.html#q6">25期末 Q6</a><a href="2023-final.html#q7">23期末 Q7</a></span></li>
+    <li><a class="l" href="../ch9/02-init.html#init">K-Means 的初始化<small>inertia、K-Means++、Mini-batch K-Means</small></a><span class="qs"><a href="2025-final.html#q6">25期末 Q6</a><a href="2023-final.html#q7">23期末 Q7</a></span></li>
+    <li><a class="l" href="../ch9/03-choose-k.html#silhouette">選群數與輪廓係數<small>手肘法、輪廓係數的 a 和 b、輪廓圖</small></a><span class="qs"><a href="2025-final.html#q7">25期末 Q7</a><a href="2024-final.html#q8">24期末 Q8</a></span></li>
     <li class="none"><a class="l" href="../ch9/04-limits-apps.html">K-Means 的限制與應用<small>影像分割、分群當作前處理、半監督式學習</small></a><span class="qs"><em>未出題</em></span></li>
     <li class="none"><a class="l" href="../ch9/05-dbscan.html">DBSCAN<small>核心點、邊界點和雜訊、eps 和 min_samples</small></a><span class="qs"><em>未出題</em></span></li>
-    <li><a class="l" href="../ch9/06-gaussian.html#multivariate">高斯分布<small>機率密度、平均向量與共變異數矩陣</small></a><span class="qs"><a href="2024-final.html#q9">24期末 Q9</a></span></li>
-    <li><a class="l" href="../ch9/07-gmm.html#generate">高斯混合模型<small>三種參數、後驗機率與分群邊界</small></a><span class="qs"><a href="2024-final.html#q9">24期末 Q9</a><a href="2024-final.html#q10">24期末 Q10</a><a href="2023-final.html#q8">23期末 Q8</a></span></li>
-    <li><a class="l" href="../ch9/08-anomaly.html#threshold">用 GMM 偵測異常<small>密度門檻與百分位數、其他異常偵測方法</small></a><span class="qs"><a href="2024-final.html#q10">24期末 Q10</a><a href="2023-final.html#q8">23期末 Q8</a></span></li>
-    <li><a class="l" href="../ch9/09-em.html#em">概似函數與 EM<small>最大概似估計、E 步驟和 M 步驟</small></a><span class="qs"><a href="2024-final.html#q9">24期末 Q9</a></span></li>
-    <li><a class="l" href="../ch9/10-bic-bayes.html#summary">選群數、貝氏 GMM 與整章整理<small>BIC 與 AIC、貝氏 GMM、第 9 章整理</small></a><span class="qs"><a href="2024-final.html#q8">24期末 Q8</a><a href="2024-final.html#q9">24期末 Q9</a><a href="2024-final.html#q10">24期末 Q10</a><a href="2023-final.html#q7">23期末 Q7</a><a href="2023-final.html#q8">23期末 Q8</a></span></li>
+    <li><a class="l" href="../ch9/06-gaussian.html#multivariate">高斯分布<small>機率密度、平均向量與共變異數矩陣</small></a><span class="qs"><a href="2025-final.html#q8">25期末 Q8</a><a href="2024-final.html#q9">24期末 Q9</a></span></li>
+    <li><a class="l" href="../ch9/07-gmm.html#generate">高斯混合模型<small>三種參數、後驗機率與分群邊界</small></a><span class="qs"><a href="2025-final.html#q8">25期末 Q8</a><a href="2025-final.html#q9">25期末 Q9</a><a href="2024-final.html#q9">24期末 Q9</a><a href="2024-final.html#q10">24期末 Q10</a><a href="2023-final.html#q8">23期末 Q8</a></span></li>
+    <li><a class="l" href="../ch9/08-anomaly.html#threshold">用 GMM 偵測異常<small>密度門檻與百分位數、其他異常偵測方法</small></a><span class="qs"><a href="2025-final.html#q9">25期末 Q9</a><a href="2024-final.html#q10">24期末 Q10</a><a href="2023-final.html#q8">23期末 Q8</a></span></li>
+    <li><a class="l" href="../ch9/09-em.html#em">概似函數與 EM<small>最大概似估計、E 步驟和 M 步驟</small></a><span class="qs"><a href="2025-final.html#q8">25期末 Q8</a><a href="2024-final.html#q9">24期末 Q9</a></span></li>
+    <li><a class="l" href="../ch9/10-bic-bayes.html#summary">選群數、貝氏 GMM 與整章整理<small>BIC 與 AIC、貝氏 GMM、第 9 章整理</small></a><span class="qs"><a href="2025-final.html#q6">25期末 Q6</a><a href="2025-final.html#q7">25期末 Q7</a><a href="2025-final.html#q8">25期末 Q8</a><a href="2025-final.html#q9">25期末 Q9</a><a href="2024-final.html#q8">24期末 Q8</a><a href="2024-final.html#q9">24期末 Q9</a><a href="2024-final.html#q10">24期末 Q10</a><a href="2023-final.html#q7">23期末 Q7</a><a href="2023-final.html#q8">23期末 Q8</a></span></li>
   </ul>
 </div>
 
@@ -596,7 +623,7 @@ table.mt.gb-t td,table.mt.gb-t th{text-align:center}
 <script>
 (function(){
 /* progress for each exam, read from the "我會了" marks on the exam page */
-[['2024-mid',8],['2024-final',10],['2023-final',8]].forEach(function(e){var id=e[0],total=e[1];
+[['2024-mid',8],['2025-final',9],['2024-final',10],['2023-final',8]].forEach(function(e){var id=e[0],total=e[1];
   var got=[];try{got=JSON.parse(localStorage.getItem('mlnotes:exam:'+id)||'[]')||[]}catch(e){}
   var bar=document.getElementById('p-'+id),txt=document.getElementById('t-'+id);
   if(bar)bar.style.width=(100*got.length/total)+'%';
